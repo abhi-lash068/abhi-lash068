@@ -1,214 +1,97 @@
-\<!--
-&#x20; GITHUB PROFILE README
-&#x20; Username: abhi-lash068
-&#x20; Theme: Kali Linux / Hacker Terminal
-\-->
+# Hey, I'm Abhilash H. 👋
 
-\<div align="center">
+### Cybersecurity Enthusiast | Security Researcher | CTF Player
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00FF66&center=true&vCenter=true&width=650&lines=Initializing+Cybersecurity+Lab...;Welcome+to+Abhilash](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=24\&duration=3000\&pause=1000\&color=00FF66\&center=true\&vCenter=true\&width=650\&lines=Initializing+Cybersecurity+Lab...;Welcome+to+Abhilash)'s+Terminal;Exploring+Security+%26+Vulnerabilities;Learn.+Analyze.+Secure." alt="Terminal typing animation" />
+I'm an Information Technology student passionate about cybersecurity, security research, and understanding how systems can be attacked, analyzed, and secured.
 
-\<br/>
+I enjoy exploring vulnerabilities, investigating suspicious files, experimenting with Linux security tools, and building practical cybersecurity solutions.
 
-\<img src="[https://img.shields.io/badge/USER-abhilash-00ff66?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/USER-abhilash-00ff66?style=for-the-badge\&logo=linux\&logoColor=black)" />
-\<img src="[https://img.shields.io/badge/SYSTEM-Kali_Linux-00ff66?style=for-the-badge&logo=kalilinux&logoColor=black](https://img.shields.io/badge/SYSTEM-Kali_Linux-00ff66?style=for-the-badge\&logo=kalilinux\&logoColor=black)" />
-\<img src="[https://img.shields.io/badge/STATUS-Learning-00ff66?style=for-the-badge](https://img.shields.io/badge/STATUS-Learning-00ff66?style=for-the-badge)" />
-
-\</div>
+- 🔐 Exploring Application Security and System Security
+- 🕵️ Interested in Digital Forensics and Malware Analysis
+- 🏴‍☠️ Practicing CTF challenges and security labs
+- 🐧 Working with Kali Linux and Linux environments
+- 🛠️ Building practical cybersecurity tools using Python
+- 🚀 Currently developing **DataGuard**, a cloud-native security enforcement project
 
 ---
 
-## `01 // SYSTEM INFORMATION`
+## 🧪 Areas of Interest
 
-```bash
-┌──(abhilash㉿kali)-[~]
-└─$ whoami
+- Application Security
+- Digital Forensics
+- Malware Analysis
+- Network Security
+- Vulnerability Assessment
+- Cloud Security
+- System Exploitation
+- Security Automation
 
-Abhilash H.
-Cybersecurity Enthusiast | Security Research Learner | CTF Player
-
-┌──(abhilash㉿kali)-[~]
-└─$ cat about.txt
-
-Information Technology student passionate about cybersecurity,
-security research, and understanding how systems work.
-
-Exploring vulnerabilities, analyzing suspicious files,
-experimenting with security tools, and building practical projects.
-```
-
-## `02 // RESEARCH INTERESTS`
-
-```bash
-┌──(abhilash㉿kali)-[~]
-└─$ cat interests.txt
-```
-
-```text
-[+] Network Security
-[+] Vulnerability Assessment
-[+] Malware Analysis (Beginner)
-[+] System Security
-[+] Cloud Security
-[+] Ethical Hacking & CTFs
-```
-
-## `03 // TECHNICAL ARSENAL`
+## 🛠️ Technical Toolkit
 
 **Programming**
 
-\<img src="[https://skillicons.dev/icons?i=python,c,cpp,sql](https://skillicons.dev/icons?i=python,c,cpp,sql)" />
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**Security Tools**
+**Security & Analysis**
 
-\<img src="[https://skillicons.dev/icons?i=linux,docker,git,bash](https://skillicons.dev/icons?i=linux,docker,git,bash)" />
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white)
+![Ghidra](https://img.shields.io/badge/Ghidra-Analysis-CC0000?style=flat-square)
 
-```text
-Security & Analysis:
-  Kali Linux | Burp Suite | Wireshark
-  Metasploit | Ghidra | Binwalk
-  ExifTool | Hashcat | John the Ripper
-```
+**Tools & Platforms**
 
-**Development & Platforms**
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-\<img src="[https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,mysql,vscode,androidstudio](https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,mysql,vscode,androidstudio)" />
+## 🚩 Featured Projects
 
-## `04 // PROJECTS`
+### 🔹 CyberGuard
+AI-powered phishing URL detection project.
 
-```bash
-┌──(abhilash㉿kali)-[~/projects]
-└─$ ls -la
-```
+### 🔹 DataGuard
+Cloud-native security enforcement middleware for controlling communication between microservices.
 
-### [01] DataGuard
+### 🔹 Security Research & Digital Forensics
+Hands-on investigations, file analysis, and security experiments.
 
-**Cloud-Native Security Enforcement Middleware**
-
-- Policy-based access control between microservices.
-- Identity verification and request enforcement.
-- Allow/block decisions based on security policies.
-- Docker-based architecture.
-
-`Python` `Docker` `Microservices` `Security Policies`
-
-### [02] CyberGuard
-
-**AI-Powered Phishing URL Detection**
-
-- Detecting potentially malicious URLs.
-- Exploring machine learning for phishing detection.
-- Building a practical security-focused application.
-
-`Python` `AI/ML` `Cybersecurity`
-
-### [03] Security Research & Analysis
-
-**Hands-on Security Learning**
-
-- Static file inspection and analysis.
-- File extraction and metadata inspection.
-- Learning binary analysis and executable structures.
-- Experimenting with Linux security utilities.
-
-`Kali Linux` `Binwalk` `ExifTool` `Ghidra`
-
-### [04] Python Security Tools
-
-**Security-Oriented Python Projects**
-
-- Password Strength Evaluator
-- AES Text Encryption Demonstration
-- Security awareness and testing utilities
-
-`Python` `Tkinter` `Cryptography`
-
-## `05 // CTF & SECURITY ACTIVITIES`
-
-```bash
-┌──(abhilash㉿kali)-[~/ctf]
-└─$ cat achievements.txt
-```
-
-```text
-[+] Pentathon 2025 – NCIIPC & AICTE
-    Individual Participant | Stage 2 Shortlisted
-
-[+] CTF Challenges
-    Web | Forensics | Cryptography | Pwn
-
-[+] TCS HackQuest Season 11
-    CTF Participation
-```
-
-## `06 // CURRENT LEARNING`
-
-```bash
-┌──(abhilash㉿kali)-[~]
-└─$ ./learning.sh
-```
-
-```text
-[*] Network Security
-[*] Web Application Security
-[*] Linux & System Security
-[*] Malware Analysis Fundamentals
-[*] Cloud & Container Security
-[*] Vulnerability Research
-[*] Practical CTF Challenges
-
-[!] Learning in progress...
-```
-
-## `07 // GITHUB STATISTICS`
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=abhi-lash068&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=000000](https://github-readme-stats.vercel.app/api?username=abhi-lash068\&show_icons=true\&theme=chartreuse-dark\&hide_border=true\&bg_color=000000)" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=abhi-lash068&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=000000](https://github-readme-stats.vercel.app/api/top-langs/?username=abhi-lash068\&layout=compact\&theme=chartreuse-dark\&hide_border=true\&bg_color=000000)" />
-
-\<img width="90%" src="[https://streak-stats.demolab.com?user=abhi-lash068&theme=chartreuse-dark&hide_border=true&background=000000](https://streak-stats.demolab.com?user=abhi-lash068\&theme=chartreuse-dark\&hide_border=true\&background=000000)" />
-
-\</div>
-
-## `08 // CONNECT`
-
-```bash
-┌──(abhilash㉿kali)-[~]
-└─$ ./connect.sh
-```
-
-\<div align="center">
-
-\<a href="[https://github.com/abhi-lash068](https://github.com/abhi-lash068)"> \<img src="[https://img.shields.io/badge/GitHub-00ff66?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/GitHub-00ff66?style=for-the-badge\&logo=github\&logoColor=black)" /> \</a>
-
-\<a href="[https://www.linkedin.com/in/abhilash-h-62789527a](https://www.linkedin.com/in/abhilash-h-62789527a)"> \<img src="[https://img.shields.io/badge/LinkedIn-00ff66?style=for-the-badge&logo=linkedin&logoColor=black](https://img.shields.io/badge/LinkedIn-00ff66?style=for-the-badge\&logo=linkedin\&logoColor=black)" /> \</a>
-
-\<a href="[https://cyber-portfolio-bice.vercel.app/](https://cyber-portfolio-bice.vercel.app/)">
-\<img src="[https://img.shields.io/badge/Portfolio-00ff66?style=for-the-badge&logo=vercel&logoColor=black](https://img.shields.io/badge/Portfolio-00ff66?style=for-the-badge\&logo=vercel\&logoColor=black)" />
-\</a>
-
-\</div>
+### 🔹 CTF Practice
+Learning through Capture The Flag challenges, security labs, and practical experimentation.
 
 ---
 
-\<div align="center">
+## 🏆 Experience & Activities
 
-```text
-┌───────────────────────────────────────────────┐
-│                                               │
-│   [ SYSTEM MESSAGE ]                          │
-│                                               │
-│   Understand the vulnerability.               │
-│   Investigate the evidence.                   │
-│   Build the defense.                          │
-│                                               │
-│   STATUS: ALWAYS LEARNING                     │
-│                                               │
-└───────────────────────────────────────────────┘
-```
+- Pentathon 2025 – NCIIPC & AICTE, shortlisted for Stage 2.
+- Cybersecurity CTF participation and hands-on security challenges.
+- Data Science Internship – Techvolt Software Pvt. Ltd.
+- Cybersecurity community and technical event participation.
 
-**`abhilash@kali:~$`** `Stay curious. Keep exploring. Stay ethical.`
+## 📊 GitHub Statistics
 
-\</div>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abhi-lash068&show_icons=true&theme=transparent&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abhi-lash068&layout=compact&theme=transparent&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=abhi-lash068&theme=transparent&hide_border=true)
+
+---
+
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abhilash-h-62789527a)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel)](https://cyber-portfolio-bice.vercel.app/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/abhi-lash068)
+
+---
+
+*"Understand the vulnerability. Investigate the evidence. Build the defense."*
+
+</> 
