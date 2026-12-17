@@ -15,16 +15,14 @@ I enjoy exploring vulnerabilities, investigating suspicious files, experimenting
 
 ---
 
-## 🧪 Areas of Interest
+## 🔐 Areas of Interest
 
-- Application Security
-- Digital Forensics
-- Malware Analysis
-- Network Security
-- Vulnerability Assessment
-- Cloud Security
-- System Exploitation
-- Security Automation
+- 🌐 Network Security
+- 🛡️ Vulnerability Assessment
+- 🦠 Malware Analysis (Beginner)
+- 💻 System Security
+- ☁️ Cloud Security
+- 🏴‍☠️ Ethical Hacking & CTFs
 
 ## 🛠️ Technical Toolkit
 
