@@ -1,4 +1,21 @@
+<table> <tr> <td width="35%" align="center"> <img src="./assets/passport_photo.png" width="220" alt="Abhilash H." /> <br/> <b>Abhilash H.</b> <br/> Cybersecurity Enthusiast </td> <td width="65%" valign="middle">
 
+<img src=""https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2200&pause=1000&color=00FF66&vCenter=true&width=480&lines=abhilash%40kali%3A~%24+whoami;Abhilash+H.;abhilash%40kali%3A~%24+cat+interests.txt;Network+Security+%7C+Cloud+Security;abhilash%40kali%3A~%24+echo+%22Learn.+Analyze.+Secure.%22" (https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2200&pause=1000&color=00FF66&vCenter=true&width=480&lines=abhilash%40kali%3A~%24+whoami;Abhilash+H.;abhilash%40kali%3A~%24+cat+interests.txt;Network+Security+%7C+Cloud+Security;abhilash%40kali%3A~%24+echo+%22Learn.+Analyze.+Secure.%22)" alt="Terminal animation"/>
+
+┌──(abhilash㉿kali)-[~]
+└─$ ./start.sh
+
+[+] Security environment initialized
+[+] Research mode: ACTIVE
+[+] Learning mode: ALWAYS ON
+
+abhilash@kali:~$ _
+
+</td>
+</tr>
+</table>
+
+---
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=1800&pause=900&color=00FF66&center=true&vCenter=true&width=650&lines=abhilash%40kali%3A~%24+whoami;Abhilash+H.+%7C+Cybersecurity+Enthusiast;abhilash%40kali%3A~%24+cat+interests.txt;Network+Security+%7C+Cloud+Security+%7C+CTFs;abhilash%40kali%3A~%24+echo+%22Learn.+Analyze.+Secure.%22;Learn.+Analyze.+Secure." alt="Animated terminal introduction"/>
