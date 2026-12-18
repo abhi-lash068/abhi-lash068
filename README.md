@@ -1,10 +1,8 @@
-```bash
-┌──(abhilash㉿kali)-[~]
-└─$ whoami
+<div align="center">
 
-Abhilash H. | Cybersecurity Enthusiast
-└─$ echo "Exploring Vulnerabilities | Building Defenses"
-```
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=1800&pause=900&color=00FF66&center=true&vCenter=true&width=650&lines=abhilash%40kali%3A~%24+whoami;Abhilash+H.+%7C+Cybersecurity+Enthusiast;abhilash%40kali%3A~%24+cat+interests.txt;Network+Security+%7C+Cloud+Security+%7C+CTFs;abhilash%40kali%3A~%24+echo+%22Learn.+Analyze.+Secure.%22;Learn.+Analyze.+Secure." alt="Animated terminal introduction"/>
+
+</div>
 
 # Hey, I'm Abhilash H. 👋
 
