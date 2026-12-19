@@ -4,7 +4,6 @@
 
 <h2>Abhilash H.</h2>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2000&pause=1000&color=00FF66&center=true&vCenter=true&width=600&lines=abhilash%40kali%3A~%24+whoami;Cybersecurity+Enthusiast;abhilash%40kali%3A~%24+cat+interests.txt;Network+Security+%7C+Cloud+Security+%7C+CTFs;abhilash%40kali%3A~%24+echo+%22Learn.+Analyze.+Secure.%22" alt="Terminal typing animation" />
 
 </div>
 
@@ -27,7 +26,6 @@ abhilash@kali:~$ _
 
 ---
 
-# Hey, I'm Abhilash H. 👋
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=1800&pause=900&color=00FF66&center=true&vCenter=true&width=650&lines=abhilash%40kali%3A~%24+whoami;Abhilash+H.+%7C+Cybersecurity+Enthusiast;abhilash%40kali%3A~%24+cat+interests.txt;Network+Security+%7C+Cloud+Security+%7C+CTFs;abhilash%40kali%3A~%24+echo+%22Learn.+Analyze.+Secure.%22;Learn.+Analyze.+Secure." alt="Animated terminal introduction"/>
