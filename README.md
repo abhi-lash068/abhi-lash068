@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile.webp" width="150" alt="Abhilash H." />
+<img src="./assets/passport_photo.png" width="150" alt="Abhilash H." />
 
 <h2>Abhilash H.</h2>
 
