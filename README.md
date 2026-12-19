@@ -1,36 +1,29 @@
-<div align="center">
+<table width="100%">
+<tr>
+<td width="30%" align="center" valign="middle">
+<img src="./assets/passport_photo.png" width="170" alt="Abhilash H." />
+<br/>
+<b>Abhilash H.</b>
+<br/>
+<sub>Cybersecurity Enthusiast</sub>
+</td>
+<td width="70%" valign="middle">
 
-<img src="./assets/passport_photo.png" width="150" alt="Abhilash H." />
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2000&pause=1000&color=00FF66&center=false&vCenter=true&width=350&lines=abhilash%40kali%3A~%24+whoami;Cybersecurity+Enthusiast;abhilash%40kali%3A~%24+cat+interests.txt;Network+Security;Cloud+Security+%7C+CTF;abhilash%40kali%3A~%24+./start.sh" alt="Terminal typing animation"/>
 
-<h2>Abhilash H.</h2>
-
-
-</div>
-
-```bash
+<pre>
 ┌──(abhilash㉿kali)-[~]
 └─$ ./start.sh
 
-[+] Security environment initialized
 [+] Research mode: ACTIVE
-[+] Learning mode: ALWAYS ON
+[+] Learning mode: ON
 
 abhilash@kali:~$ _
-```
+</pre>
 
-<div align="center">
-
-**Exploring Vulnerabilities | Building Defenses**
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=1800&pause=900&color=00FF66&center=true&vCenter=true&width=650&lines=abhilash%40kali%3A~%24+whoami;Abhilash+H.+%7C+Cybersecurity+Enthusiast;abhilash%40kali%3A~%24+cat+interests.txt;Network+Security+%7C+Cloud+Security+%7C+CTFs;abhilash%40kali%3A~%24+echo+%22Learn.+Analyze.+Secure.%22;Learn.+Analyze.+Secure." alt="Animated terminal introduction"/>
-
-</div>
+</td>
+</tr>
+</table>
 
 # Hey, I'm Abhilash H. 👋
 
