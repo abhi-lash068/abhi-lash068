@@ -94,8 +94,8 @@ Learning through Capture The Flag challenges, security labs, and practical exper
 
 - Pentathon 2025 – NCIIPC & AICTE, shortlisted for Stage 2.
 - Cybersecurity CTF participation and hands-on security challenges.
-- Data Science Internship – Techvolt Software Pvt. Ltd.
 - Cybersecurity community and technical event participation.
+- Cybersecurity research contributer at Gamkers
 
 ## 📊 GitHub Statistics
 
